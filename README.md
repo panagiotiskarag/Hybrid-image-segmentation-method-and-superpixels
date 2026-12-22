@@ -1,4 +1,5 @@
-Overview
+Overview:
+
 A standalone C program for low-level grayscale image segmentation on raw binary images (`324x268`, `image268x324`), exporting segmented maps to `region_output.raw` and `superpixel_output.raw`.
 Segmentation Methods
 
